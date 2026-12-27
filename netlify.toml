@@ -3,6 +3,7 @@ command = "rm -rf __obsidian __site && mkdir __obsidian && mv * __obsidian || tr
 publish = "public"
 
 [build.environment]
+MISE_PYTHON_GITHUB_ATTESTATIONS = "false"
 # (Optional) Text in landing page button
 LANDING_BUTTON = "Explore👆"
 # (Optional) Site description on landing page
