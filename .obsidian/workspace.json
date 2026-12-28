@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "todo.md.md",
+                "file": "publications.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "todo.md"
+              "title": "publications"
             }
           }
         ]
@@ -193,18 +193,22 @@
   },
   "active": "d346c04fd0ab8f22",
   "lastOpenFiles": [
-    "Summary/2-Fellowships.md",
-    "todo.md.md",
-    "Summary/1-Identifiers.md",
     "home.md",
+    "fellowships.md",
+    "contact.md",
+    "Interests/representation learning.md",
+    "Interests/complex networks.md",
+    "Interests/semantic change.md",
+    "Work/Unraveling the hCoV-19 informational architecture.md",
+    "Work/Modeling changing scientific concepts with complex networks.md",
+    "Work/Discursive parallels of the chemical revolution.md",
+    "publications.md",
+    "Talks.md",
+    "Secondments & Service.md",
     "Summary/7-Service.md",
-    "Summary/6-Secondments.md",
-    "Summary/5-Communications.md",
     "Summary/4-Projects.md",
-    "Summary/3-Publications.md",
-    "Output/Unraveling the hCoV-19 informational architecture.md",
-    "Output/Modeling changing scientific concepts with complex networks.md",
-    "Output/Discursive parallels of the chemical revolution.md",
+    "Summary/1-Identifiers.md",
+    "todo.md.md",
     "Summary/Untitled 1.md",
     "Summary/7-Communications.md",
     "INDEX"

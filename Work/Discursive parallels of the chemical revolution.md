@@ -4,13 +4,8 @@ updated:
 tags:
   - distributional-semantics
 ---
-# Abstract
-#TBA
-# Citation
-
-## APA style 7th edition
+#### Citation
 Aguilar-Valdez, S., Phan-Tất, B., Speelman, D., Geeraerts, D., & Degaetano-Ortlieb, S. (2026). Discursive parallels of the chemical revolution: Topic modelling and distributional analysis. In G. Graßhoff, A. Simons, A. Wüthrich, & M. Zichert (Eds), Large Language Models for the History, Philosophy, and Sociology of Science: Reflections from a Field in Motion (pp. 271–290). transcript. https://doi.org/10.14361/9783839447529-271
-## .bibtex
 
 ```
 

@@ -5,13 +5,10 @@ tags:
   - concept-representation
   - conceptual-change
 ---
-# Abstract
+#### Abstract
 While context embeddings produced by LLMs can be used to estimate conceptual change, these representations are often not interpretable nor time-aware. Moreover, bias augmentation in historical data poses a non-trivial risk to researchers in the Digital Humanities. Hence, to model reliable concept trajectories in evolving scholarship, in this work we develop a framework that represents prototypical concepts through complex networks based on topics. Utilizing the Royal Society Corpus, we analyzed two competing theories from the Chemical Revolution (phlogiston vs. oxygen) as a case study to show that onomasiological change is linked to higher entropy and topological density, indicating increased diversity of ideas and connectivity effort.
-# Citation
-
-## APA style 7th edition
+#### Citation
 Aguilar Valdez, S., & Degaetano-Ortlieb, S. (2026). Modeling Changing Scientific Concepts with Complex Networks: A Case Study on the Chemical Revolution. In D. Alves, Y. Bizzoni, S. Degaetano-Ortlieb, A. Kazantseva, J. Pagel, & S. Szpakowicz (Eds), Proceedings of the 10th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature 2026 (pp. 146–156). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.latechclfl-1.14
-## .bibtex
 
 ```
 @inproceedings{AguilarValdez_2026_ModelingChangingScientific,
