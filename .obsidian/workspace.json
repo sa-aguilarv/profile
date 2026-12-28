@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publications.md",
+                "file": "Interests/semantic change.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "publications"
+              "title": "semantic change"
             }
           }
         ]
@@ -193,16 +193,16 @@
   },
   "active": "d346c04fd0ab8f22",
   "lastOpenFiles": [
-    "home.md",
-    "fellowships.md",
-    "contact.md",
     "Interests/representation learning.md",
     "Interests/complex networks.md",
     "Interests/semantic change.md",
+    "home.md",
+    "fellowships.md",
+    "contact.md",
+    "publications.md",
     "Work/Unraveling the hCoV-19 informational architecture.md",
     "Work/Modeling changing scientific concepts with complex networks.md",
     "Work/Discursive parallels of the chemical revolution.md",
-    "publications.md",
     "Talks.md",
     "Secondments & Service.md",
     "Summary/7-Service.md",
